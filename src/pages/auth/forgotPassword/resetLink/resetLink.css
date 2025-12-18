@@ -1,0 +1,137 @@
+
+
+
+
+
+
+
+
+
+
+/* ========= GLOBAL RESET ========= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inconsolata", monospace;
+}
+
+/* ========= BACKGROUND ========= */
+.reset-link-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://img.freepik.com/free-vector/futuristic-background-design_23-2148503793.jpg?semt=ais_se_enriched&w=740&q=80")
+    no-repeat center center / cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  position: relative;
+}
+
+.reset-link-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  z-index: 0;
+}
+
+/* ========= CARD ========= */
+.reset-link-card {
+  position: relative;
+  z-index: 1;
+  width: 460px;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px 35px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+}
+
+/* ========= HEADINGS ========= */
+.reset-link-card h1 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+/* ========= FORM ========= */
+.reset-link-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.reset-link-form label {
+  color: #d1b6ff;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.reset-link-form input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin-top: 5px;
+  border: none;
+  border-bottom: 1px solid #9c27b0;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+  font-family: "Dancing Script", cursive;
+}
+
+.reset-link-form input[type="password"]::placeholder {
+  color: #f1f1f1;
+}
+
+.reset-link-form input[type="password"]:focus {
+  border-color: #d05ce3;
+}
+
+.error {
+  color: #ffb3b3;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* ========= BUTTON ========= */
+.reset-btn {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  background: #6c2b36;
+  border: none;
+  border-radius: 8px;
+  color: #eff0f3;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.reset-btn:hover {
+  background: #e2e2e2;
+  color: #ff758c;
+  transform: scale(1.03);
+}
+
+/* ========= RESPONSIVE ========= */
+@media (max-width: 480px) {
+  .reset-link-card {
+    width: 90%;
+    padding: 30px 25px;
+  }
+
+  .reset-link-card h1 {
+    font-size: 22px;
+  }
+}

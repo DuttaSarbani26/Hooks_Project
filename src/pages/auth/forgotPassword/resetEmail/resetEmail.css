@@ -1,0 +1,167 @@
+/* .reset-email-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.reset-email-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 300px;
+}
+
+.reset-email-form input {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0b7dda;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+} */
+
+
+/* ========= GLOBAL RESET ========= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inconsolata", monospace;
+}
+
+/* ========= BACKGROUND ========= */
+.reset-email-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: url("https://img.freepik.com/free-vector/futuristic-background-design_23-2148503793.jpg?semt=ais_se_enriched&w=740&q=80")
+    no-repeat center center / cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  position: relative;
+  color: #fff;
+}
+
+.reset-email-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* background: rgba(0, 0, 0, 0.45); */
+  backdrop-filter: blur(6px);
+  z-index: 0;
+}
+
+/* ========= CARD AREA ========= */
+.reset-email-container > * {
+  position: relative;
+  z-index: 1;
+}
+
+.reset-email-container h3 {
+  font-size: 26px;
+  color: #fff;
+  margin-bottom: 10px;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+.reset-email-container p {
+  color: #e2c7ff;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+/* ========= FORM ========= */
+.reset-email-form {
+  margin-top: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px 35px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 400px;
+  max-width: 90%;
+}
+
+/* ========= INPUT ========= */
+.reset-email-form input {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  border-bottom: 1px solid #9c27b0;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+  font-family: "Dancing Script", cursive;
+}
+
+.reset-email-form input::placeholder {
+  color: #f1f1f1;
+}
+
+.reset-email-form input:focus {
+  border-color: #d05ce3;
+}
+
+
+.error {
+  color: #ffb3b3;
+  font-size: 13px;
+  margin-top: 8px;
+  align-self: flex-start;
+}
+
+.reset-email-form button {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  background: #6c2b36;
+  border: none;
+  border-radius: 8px;
+  color: #eff0f3;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.reset-email-form button:hover {
+  background: #e2e2e2;
+  color: #ff758c;
+  transform: scale(1.03);
+}
+
+
+@media (max-width: 480px) {
+  .reset-email-container h3 {
+    font-size: 22px;
+  }
+
+  .reset-email-form {
+    padding: 25px 20px;
+  }
+}
+

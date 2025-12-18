@@ -1,0 +1,149 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inconsolata", monospace;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://img.freepik.com/free-vector/futuristic-background-design_23-2148503793.jpg?semt=ais_se_enriched&w=740&q=80") no-repeat center center/cover;
+  background-attachment: fixed;
+  overflow: hidden;
+}
+
+
+
+.login-card {
+  position: relative;
+  width: 480px;
+  max-width: 400px;
+  background: transparent;
+  padding: 40px 35px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+}
+
+
+.login-image-container {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 15px auto;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid rgba(255,255,255,0.6);
+}
+
+.login-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.login-title {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-form input {
+   width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: none;
+  border-bottom: 1px solid #9c27b0;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+   font-family: "Dancing Script", cursive;
+}
+
+.login-form input::placeholder {
+  color: #f1f1f1;
+}
+
+.error {
+  color: #ffb3b3;
+  font-size: 13px;
+}
+
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.remember-label {
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.forgot-link {
+  color: #fff;
+  text-decoration: underline;
+}
+
+
+.login-btn {
+  margin-top: 10px;
+  padding: 12px;
+  background: #6c2b36;
+  border: none;
+  border-radius: 8px;
+  color: #eff0f3;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+
+.login-btn:hover {
+  background: #e2e2e2;
+  color: #ff758c;
+}
+
+
+.register-text {
+  margin-top: 15px;
+  color: #fff;
+}
+
+.register-link {
+  color: #2e2c9a;
+  font-weight: 600;
+  margin-left: 4px;
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+

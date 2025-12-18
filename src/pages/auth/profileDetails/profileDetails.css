@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inconsolata", monospace;
+}
+body,
+.profile-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://img.freepik.com/free-vector/futuristic-background-design_23-2148503793.jpg?semt=ais_se_enriched&w=740&q=80")
+    no-repeat center center / cover;
+  background-attachment: fixed;
+  position: relative;
+  overflow: hidden;
+}
+
+.profile-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  z-index: 0;
+}
+.profile-card {
+  position: relative;
+  z-index: 1;
+  width: 500px;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px 35px;
+  border-radius: 20px;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  transition: all 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: scale(1.02);
+}
+.profile-card h1 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+.profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #b565f5;
+  box-shadow: 0 0 20px rgba(181, 101, 245, 0.4);
+  margin-bottom: 20px;
+}
+.all-details {
+  color: #fff;
+  text-align: left;
+  margin-top: 10px;
+  line-height: 1.8;
+}
+
+.all-details strong {
+  color: #d1b6ff;
+  font-weight: 600;
+}
+
+.all-details p {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+.loading-text {
+  color: #fff;
+  font-size: 18px;
+  text-align: center;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+@media (max-width: 480px) {
+  .profile-card {
+    width: 90%;
+    padding: 30px 25px;
+  }
+
+  .profile-card h1 {
+    font-size: 22px;
+  }
+
+  .profile-image {
+    width: 120px;
+    height: 120px;
+  }
+
+  .all-details p {
+    font-size: 14px;
+  }
+}

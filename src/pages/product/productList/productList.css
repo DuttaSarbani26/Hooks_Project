@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inconsolata", monospace;
+}
+.table-page-container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://img.freepik.com/free-vector/futuristic-background-design_23-2148503793.jpg?semt=ais_se_enriched&w=740&q=80")
+    no-repeat center center / cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  position: relative;
+}
+.table-page-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  z-index: 0;
+}
+.table-wrapper {
+  position: relative;
+  z-index: 1;
+  width: 90%;
+  max-width: 1000px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px;
+  border-radius: 20px;
+  color: #fff;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  overflow-x: auto;
+}
+.table-heading {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #fff;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+.glass-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #fff;
+}
+
+.glass-table th,
+.glass-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: left;
+  font-size: 15px;
+}
+
+.glass-table th {
+  color: #d1b6ff;
+  font-weight: 600;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #9c27b0;
+}
+
+.glass-table tr:hover {
+  background: rgba(156, 39, 176, 0.1);
+  transition: 0.3s ease;
+}
+.glass-table a {
+  text-decoration: none;
+  color: #9c27b0;
+  font-weight: 600;
+  margin-right: 10px;
+  transition: color 0.3s ease;
+}
+
+.glass-table a:hover {
+  color: #d05ce3;
+}
+
+.glass-table button {
+  background: #6c2b36;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.glass-table button:hover {
+  background: #e2e2e2;
+  color: #ff758c;
+}
+
+.no-data {
+  text-align: center;
+  color: #ddd;
+  padding: 20px;
+  font-size: 16px;
+}
+@media (max-width: 768px) {
+  .table-wrapper {
+    padding: 25px;
+  }
+
+  .table-heading {
+    font-size: 22px;
+  }
+
+  .glass-table th,
+  .glass-table td {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .glass-table a,
+  .glass-table button {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+}

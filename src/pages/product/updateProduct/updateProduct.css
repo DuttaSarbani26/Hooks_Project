@@ -1,0 +1,149 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inconsolata", monospace;
+}
+
+.update-product-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://img.freepik.com/free-vector/futuristic-background-design_23-2148503793.jpg?semt=ais_se_enriched&w=740&q=80")
+    no-repeat center center / cover;
+  background-attachment: fixed;
+  overflow: hidden;
+  position: relative;
+}
+
+.update-product-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  z-index: 0;
+}
+
+
+.product-form {
+  position: relative;
+  z-index: 1;
+  width: 500px;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px 35px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+}
+
+
+.card-title {
+  font-size: 26px;
+  color: #fff;
+  margin-bottom: 25px;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+
+.card-title::after {
+  content: " ✎";
+  color: #d05ce3;
+  font-weight: bold;
+}
+
+
+.product-form input[type="text"],
+.product-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: none;
+  border-bottom: 1px solid #9c27b0;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+  font-family: "Dancing Script", cursive;
+}
+
+.product-form input::placeholder,
+.product-form textarea::placeholder {
+  color: #f1f1f1;
+}
+
+.product-form input:focus,
+.product-form textarea:focus {
+  border-color: #d05ce3;
+}
+
+
+.error {
+  color: #ffb3b3;
+  font-size: 13px;
+  text-align: left;
+  display: block;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+
+.submit-btn,
+.view-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 10px;
+  letter-spacing: 0.5px;
+}
+
+.submit-btn {
+  background: #6c2b36;
+  color: #eff0f3;
+}
+
+.submit-btn:hover {
+  background: #e2e2e2;
+  color: #ff758c;
+  transform: scale(1.03);
+}
+
+.view-btn {
+  background: transparent;
+  border: 1px solid #9c27b0;
+  color: #fff;
+}
+
+.view-btn:hover {
+  background: #9c27b0;
+  color: #fff;
+  transform: scale(1.02);
+}
+
+
+@media (max-width: 480px) {
+  .product-form {
+    width: 90%;
+    padding: 30px 25px;
+  }
+
+  .card-title {
+    font-size: 22px;
+  }
+
+  .submit-btn,
+  .view-btn {
+    font-size: 14px;
+  }
+}
